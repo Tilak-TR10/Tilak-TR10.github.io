@@ -59,20 +59,6 @@ const DEFAULT_PORTFOLIO_DATA = {
             ]
         },
         {
-            "id": "exp-circle-k",
-            "title": "Part-Time Associate",
-            "organization": "Circle K, Kitchener, Ontario, Canada",
-            "date": "2025 – Present",
-            "sortDate": "2025-11",
-            "kind": "experience",
-            "isVolunteer": false,
-            "inTimeline": true,
-            "bullets": [
-                "Customer service, point-of-sale operations, and inventory coordination while pursuing graduate studies in Waterloo.",
-                "Demonstrated reliable time management, teamwork, and clear communication in a fast-paced retail environment."
-            ]
-        },
-        {
             "id": "exp-self-employed",
             "title": "Self-Employed — Robotics, Agri-Tech & Embedded IoT",
             "organization": "Independent Engineering Builds (Hardware, Firmware & Telemetry)",
